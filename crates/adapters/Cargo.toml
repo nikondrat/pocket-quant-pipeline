@@ -1,0 +1,14 @@
+[package]
+name = "pocket-quant-adapters"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Pluggable backends: stub (demo), later Ollama/DuckDB"
+
+[dependencies]
+pocket-quant-core = { path = "../core" }
+async-trait = "0.1"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
